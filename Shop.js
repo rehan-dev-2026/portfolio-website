@@ -120,4 +120,4 @@ document.querySelector("#checkout-button").addEventListener("click",()=>{
 });
 document.querySelector("#year").textContent = new Date().getFullYear();
 renderProducts();
-renderCart();
+renderCart(); 
